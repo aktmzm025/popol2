@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>리버다이스 게임 홈페이지 - 프로젝트 상세</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .project-detail {
+            min-height: 100vh;
+            padding: 8rem 2rem 4rem;
+        }
+        
+        .back-button {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 600;
+            margin-bottom: 2rem;
+            transition: all 0.3s ease;
+        }
+        
+        .back-button:hover {
+            gap: 1rem;
+        }
+        
+        .project-header {
+            margin-bottom: 3rem;
+        }
+        
+        .project-main-title {
+            font-size: 3rem;
+            font-weight: 800;
+            margin-bottom: 1rem;
+            background: var(--gradient-1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .project-meta {
+            display: flex;
+            gap: 2rem;
+            flex-wrap: wrap;
+            margin-bottom: 2rem;
+        }
+        
+        .meta-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--text-muted);
+        }
+        
+        .meta-label {
+            font-weight: 600;
+            color: var(--primary);
+        }
+        
+        .content-section {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+        }
+        
+        .content-section h2 {
+            font-size: 1.8rem;
+            margin-bottom: 1.5rem;
+            color: var(--text-primary);
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+        
+        .section-icon {
+            font-size: 1.5rem;
+        }
+        
+        .content-section p {
+            color: var(--text-muted);
+            line-height: 1.8;
+            margin-bottom: 1rem;
+        }
+        
+        .feature-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1rem;
+            margin: 1.5rem 0;
+        }
+        
+        .feature-item {
+            background: rgba(99, 102, 241, 0.05);
+            padding: 1rem;
+            border-radius: 8px;
+            border-left: 3px solid var(--primary);
+        }
+        
+        .feature-item h4 {
+            color: var(--text-primary);
+            margin-bottom: 0.5rem;
+            font-size: 1.1rem;
+        }
+        
+        .tech-stack {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            margin-top: 1rem;
+        }
+        
+        .tech-badge {
+            padding: 0.5rem 1rem;
+            background: var(--gradient-1);
+            color: white;
+            border-radius: 20px;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+        
+        .challenge-item {
+            background: rgba(245, 158, 11, 0.05);
+            padding: 1.5rem;
+            border-radius: 8px;
+            border-left: 3px solid var(--warning);
+            margin-bottom: 1rem;
+        }
+        
+        .challenge-item h4 {
+            color: var(--warning);
+            margin-bottom: 0.75rem;
+        }
+        
+        .solution {
+            color: var(--success);
+            font-weight: 600;
+            margin-top: 0.75rem;
+        }
+        
+        .outcome-list {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .outcome-list li {
+            padding: 0.75rem 0;
+            border-bottom: 1px solid var(--border);
+            color: var(--text-secondary);
+            display: flex;
+            align-items: start;
+            gap: 0.75rem;
+        }
+        
+        .outcome-list li:last-child {
+            border-bottom: none;
+        }
+        
+        .outcome-list li::before {
+            content: '✓';
+            color: var(--success);
+            font-weight: bold;
+            flex-shrink: 0;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">MJ.DEV</div>
+            <ul class="nav-menu">
+                <li><a href="../index.html#home" class="nav-link">홈</a></li>
+                <li><a href="../index.html#about" class="nav-link">소개</a></li>
+                <li><a href="../index.html#skills" class="nav-link">기술</a></li>
+                <li><a href="../index.html#projects" class="nav-link">프로젝트</a></li>
+                <li><a href="../index.html#contact" class="nav-link">연락</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="project-detail">
+        <div class="container">
+            <a href="../index.html#projects" class="back-button">
+                ← 프로젝트 목록으로 돌아가기
+            </a>
+
+            <div class="project-header">
+                <h1 class="project-main-title">🎮 리버다이스 게임 홈페이지</h1>
+                <p style="font-size: 1.2rem; color: var(--text-secondary); margin-bottom: 1.5rem;">
+                    게임 소개부터 커뮤니티, 미디어, 갓챠샵까지 통합된 종합 게임 웹사이트
+                </p>
+                <div class="project-meta">
+                    <div class="meta-item">
+                        <span class="meta-label">기간:</span>
+                        <span>2024년</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-label">역할:</span>
+                        <span>Full Stack Development</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-label">팀 구성:</span>
+                        <span>개인 프로젝트</span>
+                    </div>
+                </div>
+                <div class="tech-stack">
+                    <span class="tech-badge">HTML5</span>
+                    <span class="tech-badge">CSS3</span>
+                    <span class="tech-badge">JavaScript</span>
+                    <span class="tech-badge">반응형 디자인</span>
+                </div>
+            </div>
+
+            <div class="content-section">
+                <h2><span class="section-icon">📋</span> 프로젝트 개요</h2>
+                <p>
+                    리버다이스는 주사위 게임을 기반으로 한 웹 게임 프로젝트로, 
+                    단순히 게임 기능만 제공하는 것이 아니라 <strong>게임 소개, 커뮤니티, 미디어 갤러리, 
+                    갓챠 상점, 고객센터</strong> 등 다양한 기능을 통합한 종합 게임 플랫폼입니다.
+                </p>
+                <p>
+                    사용자가 게임을 즐기는 것은 물론, 다른 플레이어와 소통하고 
+                    게임 관련 콘텐츠를 공유할 수 있는 커뮤니티 중심의 웹사이트를 목표로 개발했습니다.
+                </p>
+            </div>
+
+            <div class="content-section">
+                <h2><span class="section-icon">✨</span> 주요 기능</h2>
+                <div class="feature-list">
+                    <div class="feature-item">
+                        <h4>🎮 게임 실행 및 정보</h4>
+                        <p>주사위 게임 플레이 및 게임 규칙, 랭킹 시스템 안내</p>
+                    </div>
+                    <div class="feature-item">
+                        <h4>💬 커뮤니티</h4>
+                        <p>사용자 간 자유 게시판, 전략 공유, 팁 교환 공간</p>
+                    </div>
+                    <div class="feature-item">
+                        <h4>📸 미디어 갤러리</h4>
+                        <p>게임 스크린샷, 하이라이트 영상, 플레이 기록 공유</p>
+                    </div>
+                    <div class="feature-item">
+                        <h4>🎲 갓챠 상점</h4>
+                        <p>아이템 구매, 랜덤 박스, 캐릭터 스킨 시스템</p>
+                    </div>
+                    <div class="feature-item">
+                        <h4>📞 고객센터</h4>
+                        <p>FAQ, 문의하기, 신고 시스템, 공지사항</p>
+                    </div>
+                    <div class="feature-item">
+                        <h4>👤 회원 시스템</h4>
+                        <p>로그인, 회원가입, 프로필 관리 기능</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="content-section">
+                <h2><span class="section-icon">🛠️</span> 기술적 구현</h2>
+                
+                <h3 style="color: var(--primary); margin-top: 1.5rem; margin-bottom: 1rem;">📌 핵심 구조 설계</h3>
+                <p>
+                    <strong>프론트엔드:</strong> HTML5, CSS3, JavaScript를 사용하여 
+                    직관적이고 반응형인 사용자 인터페이스를 구현했습니다. 
+                    각 섹션은 독립적인 HTML 페이지로 구성되어 있으며, 
+                    통합 CSS를 통해 일관된 디자인을 유지합니다.
+                </p>
+                
+                <div style="background: #1e1e1e; padding: 1.5rem; border-radius: 8px; margin: 1.5rem 0; border-left: 3px solid var(--primary);">
+                    <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 0.5rem;">파일 구조:</p>
+                    <pre style="color: #d4d4d4; margin: 0; font-family: 'Consolas', monospace; font-size: 0.9rem; line-height: 1.6;"><code>riverdice/
+├── index.html           (메인 홈)
+├── game.html           (게임 실행)
+├── community.html      (커뮤니티)
+├── media.html          (미디어 갤러리)
+├── shop.html           (갓챠 상점)
+├── support.html        (고객센터)
+├── login.html          (로그인)
+├── register.html       (회원가입)
+└── css/
+    └── styles.css      (통합 스타일시트)</code></pre>
+                </div>
+
+                <h3 style="color: var(--primary); margin-top: 2rem; margin-bottom: 1rem;">💻 핵심 코드 구현</h3>
+                
+                <p><strong>1. CSS 변수를 활용한 일관된 디자인 시스템</strong></p>
+                <div style="background: #1e1e1e; padding: 1.5rem; border-radius: 8px; margin: 1rem 0;">
+                    <pre style="color: #d4d4d4; margin: 0; font-family: 'Consolas', monospace; font-size: 0.9rem; line-height: 1.6;"><code><span style="color: #c792ea;">:root</span> {
+    <span style="color: #82aaff;">--primary-color</span>: <span style="color: #c3e88d;">#FF6B6B</span>;
+    <span style="color: #82aaff;">--secondary-color</span>: <span style="color: #c3e88d;">#4ECDC4</span>;
+    <span style="color: #82aaff;">--accent-color</span>: <span style="color: #c3e88d;">#FFE66D</span>;
+    <span style="color: #82aaff;">--card-bg</span>: <span style="color: #c3e88d;">rgba(255, 255, 255, 0.1)</span>;
+    <span style="color: #82aaff;">--transition</span>: <span style="color: #c3e88d;">all 0.3s ease</span>;
+}
+
+<span style="color: #676e95;">/* 모든 페이지에서 재사용 가능한 카드 스타일 */</span>
+<span style="color: #c792ea;">.card</span> {
+    <span style="color: #82aaff;">background</span>: <span style="color: #ffcb6b;">var</span>(<span style="color: #82aaff;">--card-bg</span>);
+    <span style="color: #82aaff;">border-radius</span>: <span style="color: #c3e88d;">15px</span>;
+    <span style="color: #82aaff;">padding</span>: <span style="color: #c3e88d;">2rem</span>;
+    <span style="color: #82aaff;">transition</span>: <span style="color: #ffcb6b;">var</span>(<span style="color: #82aaff;">--transition</span>);
+}</code></pre>
+                </div>
+
+                <p><strong>2. 반응형 네비게이션 구현</strong></p>
+                <div style="background: #1e1e1e; padding: 1.5rem; border-radius: 8px; margin: 1rem 0;">
+                    <pre style="color: #d4d4d4; margin: 0; font-family: 'Consolas', monospace; font-size: 0.9rem; line-height: 1.6;"><code><span style="color: #676e95;">// 모바일 메뉴 토글 기능</span>
+<span style="color: #c792ea;">const</span> menuToggle = <span style="color: #d4d4d4;">document</span>.<span style="color: #82aaff;">querySelector</span>(<span style="color: #c3e88d;">'.menu-toggle'</span>);
+<span style="color: #c792ea;">const</span> navMenu = <span style="color: #d4d4d4;">document</span>.<span style="color: #82aaff;">querySelector</span>(<span style="color: #c3e88d;">'.nav-menu'</span>);
+
+menuToggle.<span style="color: #82aaff;">addEventListener</span>(<span style="color: #c3e88d;">'click'</span>, () => {
+    navMenu.<span style="color: #82aaff;">classList</span>.<span style="color: #82aaff;">toggle</span>(<span style="color: #c3e88d;">'active'</span>);
+    menuToggle.<span style="color: #82aaff;">classList</span>.<span style="color: #82aaff;">toggle</span>(<span style="color: #c3e88d;">'active'</span>);
+});</code></pre>
+                </div>
+
+                <p><strong>3. 갓챠 시스템 확률 계산</strong></p>
+                <div style="background: #1e1e1e; padding: 1.5rem; border-radius: 8px; margin: 1rem 0;">
+                    <pre style="color: #d4d4d4; margin: 0; font-family: 'Consolas', monospace; font-size: 0.9rem; line-height: 1.6;"><code><span style="color: #676e95;">// 등급별 확률 설정</span>
+<span style="color: #c792ea;">function</span> <span style="color: #82aaff;">gachaRoll</span>() {
+    <span style="color: #c792ea;">const</span> random = <span style="color: #d4d4d4;">Math</span>.<span style="color: #82aaff;">random</span>() * <span style="color: #f78c6c;">100</span>;
+    
+    <span style="color: #c792ea;">if</span> (random < <span style="color: #f78c6c;">1</span>) {
+        <span style="color: #c792ea;">return</span> <span style="color: #c3e88d;">'legendary'</span>; <span style="color: #676e95;">// 1% 확률</span>
+    } <span style="color: #c792ea;">else if</span> (random < <span style="color: #f78c6c;">10</span>) {
+        <span style="color: #c792ea;">return</span> <span style="color: #c3e88d;">'epic'</span>;      <span style="color: #676e95;">// 9% 확률</span>
+    } <span style="color: #c792ea;">else if</span> (random < <span style="color: #f78c6c;">40</span>) {
+        <span style="color: #c792ea;">return</span> <span style="color: #c3e88d;">'rare'</span>;      <span style="color: #676e95;">// 30% 확률</span>
+    } <span style="color: #c792ea;">else</span> {
+        <span style="color: #c792ea;">return</span> <span style="color: #c3e88d;">'common'</span>;    <span style="color: #676e95;">// 60% 확률</span>
+    }
+}</code></pre>
+                </div>
+
+                <p>
+                    <strong>반응형 디자인:</strong> Media Query를 사용하여 
+                    모바일(~768px), 태블릿(768px~1024px), 데스크톱(1024px~) 환경에 
+                    최적화된 레이아웃을 제공합니다.
+                </p>
+                
+                <p>
+                    <strong>UI/UX:</strong> 게임의 특성을 살린 역동적인 디자인과 
+                    직관적인 네비게이션을 통해 사용자 경험을 향상시켰습니다. 
+                    hover 효과와 transition을 활용하여 인터랙티브한 느낌을 강조했습니다.
+                </p>
+            </div>
+
+            <div class="content-section">
+                <h2><span class="section-icon">⚡</span> 도전과 해결</h2>
+                <div class="challenge-item">
+                    <h4>도전 1: 통합 CSS 관리</h4>
+                    <p>
+                        여러 페이지에서 일관된 스타일을 유지하면서도 각 페이지의 
+                        고유한 특성을 표현하는 것이 어려웠습니다.
+                    </p>
+                    <p class="solution">
+                        → 해결: CSS 변수를 활용하여 색상과 spacing을 체계적으로 관리하고, 
+                        모듈형 CSS 클래스를 설계하여 재사용성을 높였습니다.
+                    </p>
+                </div>
+                <div class="challenge-item">
+                    <h4>도전 2: 페이지 간 네비게이션</h4>
+                    <p>
+                        다수의 페이지를 가진 웹사이트에서 사용자가 원하는 
+                        정보를 쉽게 찾을 수 있도록 하는 것이 중요했습니다.
+                    </p>
+                    <p class="solution">
+                        → 해결: 고정 네비게이션 바와 명확한 메뉴 구조를 통해 
+                        언제든지 원하는 섹션으로 이동할 수 있도록 했습니다.
+                    </p>
+                </div>
+                <div class="challenge-item">
+                    <h4>도전 3: 다양한 기능 구현</h4>
+                    <p>
+                        게임, 커뮤니티, 상점 등 서로 다른 성격의 기능들을 
+                        하나의 웹사이트에 통합하는 과정이 복잡했습니다.
+                    </p>
+                    <p class="solution">
+                        → 해결: 각 기능을 독립적인 모듈로 설계하고, 
+                        공통 컴포넌트를 만들어 효율적으로 구현했습니다.
+                    </p>
+                </div>
+            </div>
+
+            <div class="content-section">
+                <h2><span class="section-icon">🎯</span> 프로젝트 성과</h2>
+                <ul class="outcome-list">
+                    <li>
+                        <div>
+                            <strong>통합 웹 플랫폼 구축:</strong> 게임부터 커뮤니티까지 
+                            모든 기능이 통합된 올인원 게임 웹사이트 완성
+                        </div>
+                    </li>
+                    <li>
+                        <div>
+                            <strong>반응형 디자인 구현:</strong> 모든 디바이스에서 
+                            최적화된 사용자 경험 제공
+                        </div>
+                    </li>
+                    <li>
+                        <div>
+                            <strong>모듈형 구조 설계:</strong> 유지보수가 용이한 
+                            코드 구조 확립
+                        </div>
+                    </li>
+                    <li>
+                        <div>
+                            <strong>실무 경험 습득:</strong> 대규모 웹사이트 구조 설계 및 
+                            구현 경험 획득
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="content-section">
+                <h2><span class="section-icon">💡</span> 배운 점</h2>
+                <p>
+                    이 프로젝트를 통해 단순히 코드를 작성하는 것을 넘어서, 
+                    <strong>사용자 경험을 고려한 웹사이트 설계</strong>의 중요성을 깨달았습니다. 
+                    특히 다양한 기능을 가진 복잡한 웹사이트를 구조화하고 관리하는 방법을 배웠으며, 
+                    일관성 있는 디자인 시스템을 유지하는 것이 얼마나 중요한지 알게 되었습니다.
+                </p>
+                <p>
+                    또한 CSS 변수와 모듈형 CSS 설계를 통해 유지보수가 용이한 코드를 작성하는 
+                    방법을 익혔으며, 이는 이후 프로젝트에서도 큰 도움이 되고 있습니다.
+                </p>
+            </div>
+
+            <div style="text-align: center; margin-top: 3rem;">
+                <a href="../index.html#projects" class="btn btn-primary">
+                    다른 프로젝트 보기
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 김민재. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

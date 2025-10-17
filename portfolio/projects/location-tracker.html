@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>실시간 위치추적 시스템 - 프로젝트 상세</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .project-detail {
+            min-height: 100vh;
+            padding: 8rem 2rem 4rem;
+        }
+        
+        .back-button {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 600;
+            margin-bottom: 2rem;
+            transition: all 0.3s ease;
+        }
+        
+        .back-button:hover {
+            gap: 1rem;
+        }
+        
+        .project-header {
+            margin-bottom: 3rem;
+        }
+        
+        .project-main-title {
+            font-size: 3rem;
+            font-weight: 800;
+            margin-bottom: 1rem;
+            background: var(--gradient-1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .project-meta {
+            display: flex;
+            gap: 2rem;
+            flex-wrap: wrap;
+            margin-bottom: 2rem;
+        }
+        
+        .meta-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--text-muted);
+        }
+        
+        .meta-label {
+            font-weight: 600;
+            color: var(--primary);
+        }
+        
+        .content-section {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+        }
+        
+        .content-section h2 {
+            font-size: 1.8rem;
+            margin-bottom: 1.5rem;
+            color: var(--text-primary);
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+        
+        .section-icon {
+            font-size: 1.5rem;
+        }
+        
+        .content-section p {
+            color: var(--text-muted);
+            line-height: 1.8;
+            margin-bottom: 1rem;
+        }
+        
+        .feature-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1rem;
+            margin: 1.5rem 0;
+        }
+        
+        .feature-item {
+            background: rgba(99, 102, 241, 0.05);
+            padding: 1rem;
+            border-radius: 8px;
+            border-left: 3px solid var(--primary);
+        }
+        
+        .feature-item h4 {
+            color: var(--text-primary);
+            margin-bottom: 0.5rem;
+            font-size: 1.1rem;
+        }
+        
+        .tech-stack {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            margin-top: 1rem;
+        }
+        
+        .tech-badge {
+            padding: 0.5rem 1rem;
+            background: var(--gradient-1);
+            color: white;
+            border-radius: 20px;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+        
+        .challenge-item {
+            background: rgba(245, 158, 11, 0.05);
+            padding: 1.5rem;
+            border-radius: 8px;
+            border-left: 3px solid var(--warning);
+            margin-bottom: 1rem;
+        }
+        
+        .challenge-item h4 {
+            color: var(--warning);
+            margin-bottom: 0.75rem;
+        }
+        
+        .solution {
+            color: var(--success);
+            font-weight: 600;
+            margin-top: 0.75rem;
+        }
+        
+        .outcome-list {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .outcome-list li {
+            padding: 0.75rem 0;
+            border-bottom: 1px solid var(--border);
+            color: var(--text-secondary);
+            display: flex;
+            align-items: start;
+            gap: 0.75rem;
+        }
+        
+        .outcome-list li:last-child {
+            border-bottom: none;
+        }
+        
+        .outcome-list li::before {
+            content: '✓';
+            color: var(--success);
+            font-weight: bold;
+            flex-shrink: 0;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">MJ.DEV</div>
+            <ul class="nav-menu">
+                <li><a href="../index.html#home" class="nav-link">홈</a></li>
+                <li><a href="../index.html#about" class="nav-link">소개</a></li>
+                <li><a href="../index.html#skills" class="nav-link">기술</a></li>
+                <li><a href="../index.html#projects" class="nav-link">프로젝트</a></li>
+                <li><a href="../index.html#contact" class="nav-link">연락</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="project-detail">
+        <div class="container">
+            <a href="../index.html#projects" class="back-button">
+                ← 프로젝트 목록으로 돌아가기
+            </a>
+
+            <div class="project-header">
+                <h1 class="project-main-title">📍 실시간 위치추적 시스템</h1>
+                <p style="font-size: 1.2rem; color: var(--text-secondary); margin-bottom: 1.5rem;">
+                    GPS API를 활용한 실시간 위치 추적 및 이동 경로 기록 시스템
+                </p>
+                <div class="project-meta">
+                    <div class="meta-item">
+                        <span class="meta-label">기간:</span>
+                        <span>2024년</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-label">역할:</span>
+                        <span>API 통합 및 시스템 개발</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-label">팀 구성:</span>
+                        <span>개인 프로젝트</span>
+                    </div>
+                </div>
+                <div class="tech-stack">
+                    <span class="tech-badge">JavaScript</span>
+                    <span class="tech-badge">GPS API</span>
+                    <span class="tech-badge">JSON</span>
+                    <span class="tech-badge">실시간 처리</span>
+                    <span class="tech-badge">HTML5</span>
+                </div>
+            </div>
+
+            <div class="content-section">
+                <h2><span class="section-icon">📋</span> 프로젝트 개요</h2>
+                <p>
+                    실시간 위치추적 시스템은 <strong>GPS API를 활용하여 사용자의 현재 위치를 
+                    실시간으로 추적하고, 이동 경로를 기록 및 시각화</strong>하는 웹 애플리케이션입니다.
+                </p>
+                <p>
+                    배달 서비스, 물류 관리, 또는 개인의 운동 경로 추적 등 
+                    다양한 분야에 활용할 수 있는 범용적인 위치 기반 서비스(LBS)를 
+                    구현하는 것을 목표로 개발했습니다.
+                </p>
+            </div>
+
+            <div class="content-section">
+                <h2><span class="section-icon">✨</span> 주요 기능</h2>
+                <div class="feature-list">
+                    <div class="feature-item">
+                        <h4>📍 실시간 위치 표시</h4>
+                        <p>GPS를 통해 사용자의 현재 위치를 지도에 실시간으로 표시</p>
+                    </div>
+                    <div class="feature-item">
+                        <h4>🗺️ 경로 추적</h4>
+                        <p>이동 경로를 지속적으로 기록하고 지도에 선으로 표시</p>
+                    </div>
+                    <div class="feature-item">
+                        <h4>📊 이동 통계</h4>
+                        <p>총 이동 거리, 평균 속도, 소요 시간 등 통계 정보 제공</p>
+                    </div>
+                    <div class="feature-item">
+                        <h4>💾 경로 저장</h4>
+                        <p>이동 경로 데이터를 JSON 형식으로 저장 및 불러오기</p>
+                    </div>
+                    <div class="feature-item">
+                        <h4>🎯 위치 마커</h4>
+                        <p>특정 지점에 마커를 추가하고 메모 작성 가능</p>
+                    </div>
+                    <div class="feature-item">
+                        <h4>📱 반응형 인터페이스</h4>
+                        <p>모바일 기기에서도 원활한 사용 가능</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="content-section">
+                <h2><span class="section-icon">🛠️</span> 기술적 구현</h2>
+                
+                <h3 style="color: var(--primary); margin-top: 1.5rem; margin-bottom: 1rem;">📌 핵심 기능 구현</h3>
+                
+                <p><strong>1. GPS 위치 정보 수집</strong></p>
+                <p>
+                    HTML5의 Geolocation API를 활용하여 사용자의 위치 정보를 실시간으로 수집합니다. 
+                    위치 정확도를 높이기 위해 적절한 옵션을 설정했습니다.
+                </p>
+                <div style="background: #1e1e1e; padding: 1.5rem; border-radius: 8px; margin: 1rem 0;">
+                    <pre style="color: #d4d4d4; margin: 0; font-family: 'Consolas', monospace; font-size: 0.9rem; line-height: 1.6;"><code><span style="color: #676e95;">// GPS 위치 정보 가져오기</span>
+<span style="color: #c792ea;">function</span> <span style="color: #82aaff;">getCurrentPosition</span>() {
+    <span style="color: #c792ea;">const</span> options = {
+        enableHighAccuracy: <span style="color: #f78c6c;">true</span>,  <span style="color: #676e95;">// 높은 정확도 사용</span>
+        timeout: <span style="color: #f78c6c;">5000</span>,                 <span style="color: #676e95;">// 5초 타임아웃</span>
+        maximumAge: <span style="color: #f78c6c;">0</span>                  <span style="color: #676e95;">// 캐시 사용 안 함</span>
+    };
+
+    <span style="color: #d4d4d4;">navigator</span>.geolocation.<span style="color: #82aaff;">getCurrentPosition</span>(
+        <span style="color: #676e95;">// 성공 콜백</span>
+        (position) => {
+            <span style="color: #c792ea;">const</span> lat = position.coords.latitude;
+            <span style="color: #c792ea;">const</span> lng = position.coords.longitude;
+            <span style="color: #c792ea;">const</span> accuracy = position.coords.accuracy;
+            
+            <span style="color: #82aaff;">updateMap</span>(lat, lng);
+            <span style="color: #82aaff;">saveLocation</span>(lat, lng, accuracy);
+        },
+        <span style="color: #676e95;">// 에러 콜백</span>
+        (error) => {
+            <span style="color: #d4d4d4;">console</span>.<span style="color: #82aaff;">error</span>(<span style="color: #c3e88d;">'위치 정보 가져오기 실패:'</span>, error);
+        },
+        options
+    );
+}</code></pre>
+                </div>
+
+                <p><strong>2. 실시간 경로 추적 및 기록</strong></p>
+                <p>
+                    watchPosition을 사용하여 사용자의 위치를 지속적으로 모니터링하고, 
+                    이동 경로를 배열에 저장합니다.
+                </p>
+                <div style="background: #1e1e1e; padding: 1.5rem; border-radius: 8px; margin: 1rem 0;">
+                    <pre style="color: #d4d4d4; margin: 0; font-family: 'Consolas', monospace; font-size: 0.9rem; line-height: 1.6;"><code><span style="color: #c792ea;">let</span> pathCoordinates = [];
+<span style="color: #c792ea;">let</span> watchId = <span style="color: #f78c6c;">null</span>;
+
+<span style="color: #676e95;">// 실시간 위치 추적 시작</span>
+<span style="color: #c792ea;">function</span> <span style="color: #82aaff;">startTracking</span>() {
+    watchId = <span style="color: #d4d4d4;">navigator</span>.geolocation.<span style="color: #82aaff;">watchPosition</span>(
+        (position) => {
+            <span style="color: #c792ea;">const</span> newPoint = {
+                lat: position.coords.latitude,
+                lng: position.coords.longitude,
+                timestamp: <span style="color: #c792ea;">new</span> <span style="color: #ffcb6b;">Date</span>().<span style="color: #82aaff;">toISOString</span>(),
+                accuracy: position.coords.accuracy
+            };
+            
+            <span style="color: #676e95;">// 정확도가 50m 이내일 때만 저장</span>
+            <span style="color: #c792ea;">if</span> (newPoint.accuracy <= <span style="color: #f78c6c;">50</span>) {
+                pathCoordinates.<span style="color: #82aaff;">push</span>(newPoint);
+                <span style="color: #82aaff;">drawPath</span>(pathCoordinates);
+                <span style="color: #82aaff;">calculateDistance</span>();
+            }
+        },
+        (error) => {
+            <span style="color: #d4d4d4;">console</span>.<span style="color: #82aaff;">error</span>(<span style="color: #c3e88d;">'추적 오류:'</span>, error);
+        },
+        { enableHighAccuracy: <span style="color: #f78c6c;">true</span>, timeout: <span style="color: #f78c6c;">5000</span> }
+    );
+}
+
+<span style="color: #676e95;">// 추적 중지</span>
+<span style="color: #c792ea;">function</span> <span style="color: #82aaff;">stopTracking</span>() {
+    <span style="color: #c792ea;">if</span> (watchId !== <span style="color: #f78c6c;">null</span>) {
+        <span style="color: #d4d4d4;">navigator</span>.geolocation.<span style="color: #82aaff;">clearWatch</span>(watchId);
+        watchId = <span style="color: #f78c6c;">null</span>;
+    }
+}</code></pre>
+                </div>
+
+                <p><strong>3. 이동 거리 계산 (Haversine 공식)</strong></p>
+                <p>
+                    두 GPS 좌표 간의 실제 거리를 계산하기 위해 Haversine 공식을 사용합니다.
+                </p>
+                <div style="background: #1e1e1e; padding: 1.5rem; border-radius: 8px; margin: 1rem 0;">
+                    <pre style="color: #d4d4d4; margin: 0; font-family: 'Consolas', monospace; font-size: 0.9rem; line-height: 1.6;"><code><span style="color: #676e95;">// Haversine 공식을 사용한 거리 계산</span>
+<span style="color: #c792ea;">function</span> <span style="color: #82aaff;">calculateDistance</span>(lat1, lon1, lat2, lon2) {
+    <span style="color: #c792ea;">const</span> R = <span style="color: #f78c6c;">6371</span>; <span style="color: #676e95;">// 지구 반지름 (km)</span>
+    <span style="color: #c792ea;">const</span> dLat = (lat2 - lat1) * <span style="color: #d4d4d4;">Math</span>.<span style="color: #82aaff;">PI</span> / <span style="color: #f78c6c;">180</span>;
+    <span style="color: #c792ea;">const</span> dLon = (lon2 - lon1) * <span style="color: #d4d4d4;">Math</span>.<span style="color: #82aaff;">PI</span> / <span style="color: #f78c6c;">180</span>;
+    
+    <span style="color: #c792ea;">const</span> a = 
+        <span style="color: #d4d4d4;">Math</span>.<span style="color: #82aaff;">sin</span>(dLat / <span style="color: #f78c6c;">2</span>) * <span style="color: #d4d4d4;">Math</span>.<span style="color: #82aaff;">sin</span>(dLat / <span style="color: #f78c6c;">2</span>) +
+        <span style="color: #d4d4d4;">Math</span>.<span style="color: #82aaff;">cos</span>(lat1 * <span style="color: #d4d4d4;">Math</span>.<span style="color: #82aaff;">PI</span> / <span style="color: #f78c6c;">180</span>) * 
+        <span style="color: #d4d4d4;">Math</span>.<span style="color: #82aaff;">cos</span>(lat2 * <span style="color: #d4d4d4;">Math</span>.<span style="color: #82aaff;">PI</span> / <span style="color: #f78c6c;">180</span>) *
+        <span style="color: #d4d4d4;">Math</span>.<span style="color: #82aaff;">sin</span>(dLon / <span style="color: #f78c6c;">2</span>) * <span style="color: #d4d4d4;">Math</span>.<span style="color: #82aaff;">sin</span>(dLon / <span style="color: #f78c6c;">2</span>);
+    
+    <span style="color: #c792ea;">const</span> c = <span style="color: #f78c6c;">2</span> * <span style="color: #d4d4d4;">Math</span>.<span style="color: #82aaff;">atan2</span>(<span style="color: #d4d4d4;">Math</span>.<span style="color: #82aaff;">sqrt</span>(a), <span style="color: #d4d4d4;">Math</span>.<span style="color: #82aaff;">sqrt</span>(<span style="color: #f78c6c;">1</span> - a));
+    
+    <span style="color: #c792ea;">return</span> R * c; <span style="color: #676e95;">// 거리 (km)</span>
+}
+
+<span style="color: #676e95;">// 전체 경로 거리 계산</span>
+<span style="color: #c792ea;">function</span> <span style="color: #82aaff;">getTotalDistance</span>() {
+    <span style="color: #c792ea;">let</span> total = <span style="color: #f78c6c;">0</span>;
+    <span style="color: #c792ea;">for</span> (<span style="color: #c792ea;">let</span> i = <span style="color: #f78c6c;">0</span>; i < pathCoordinates.length - <span style="color: #f78c6c;">1</span>; i++) {
+        total += <span style="color: #82aaff;">calculateDistance</span>(
+            pathCoordinates[i].lat,
+            pathCoordinates[i].lng,
+            pathCoordinates[i + <span style="color: #f78c6c;">1</span>].lat,
+            pathCoordinates[i + <span style="color: #f78c6c;">1</span>].lng
+        );
+    }
+    <span style="color: #c792ea;">return</span> total.<span style="color: #82aaff;">toFixed</span>(<span style="color: #f78c6c;">2</span>); <span style="color: #676e95;">// km 단위, 소수점 2자리</span>
+}</code></pre>
+                </div>
+
+                <p><strong>4. 경로 데이터 저장 (JSON)</strong></p>
+                <div style="background: #1e1e1e; padding: 1.5rem; border-radius: 8px; margin: 1rem 0;">
+                    <pre style="color: #d4d4d4; margin: 0; font-family: 'Consolas', monospace; font-size: 0.9rem; line-height: 1.6;"><code><span style="color: #676e95;">// 경로 데이터를 JSON으로 저장</span>
+<span style="color: #c792ea;">function</span> <span style="color: #82aaff;">savePathAsJSON</span>() {
+    <span style="color: #c792ea;">const</span> pathData = {
+        name: <span style="color: #c3e88d;">'경로_'</span> + <span style="color: #c792ea;">new</span> <span style="color: #ffcb6b;">Date</span>().<span style="color: #82aaff;">toISOString</span>(),
+        totalDistance: <span style="color: #82aaff;">getTotalDistance</span>(),
+        points: pathCoordinates,
+        startTime: pathCoordinates[<span style="color: #f78c6c;">0</span>].timestamp,
+        endTime: pathCoordinates[pathCoordinates.length - <span style="color: #f78c6c;">1</span>].timestamp
+    };
+    
+    <span style="color: #c792ea;">const</span> json = <span style="color: #d4d4d4;">JSON</span>.<span style="color: #82aaff;">stringify</span>(pathData, <span style="color: #f78c6c;">null</span>, <span style="color: #f78c6c;">2</span>);
+    <span style="color: #c792ea;">const</span> blob = <span style="color: #c792ea;">new</span> <span style="color: #ffcb6b;">Blob</span>([json], { type: <span style="color: #c3e88d;">'application/json'</span> });
+    <span style="color: #c792ea;">const</span> url = <span style="color: #d4d4d4;">URL</span>.<span style="color: #82aaff;">createObjectURL</span>(blob);
+    
+    <span style="color: #676e95;">// 다운로드 링크 생성</span>
+    <span style="color: #c792ea;">const</span> a = <span style="color: #d4d4d4;">document</span>.<span style="color: #82aaff;">createElement</span>(<span style="color: #c3e88d;">'a'</span>);
+    a.href = url;
+    a.download = <span style="color: #c3e88d;">'path.json'</span>;
+    a.<span style="color: #82aaff;">click</span>();
+}</code></pre>
+                </div>
+
+                <p>
+                    <strong>지도 시각화:</strong> Leaflet 또는 Google Maps API를 사용하여 
+                    위치 정보를 지도에 시각적으로 표현했습니다. 
+                    경로는 Polyline을 사용하여 연속된 선으로 표시됩니다.
+                </p>
+                
+                <p>
+                    <strong>성능 최적화:</strong> setInterval을 사용하여 일정 주기로 
+                    위치를 업데이트하고, 이전 위치와 비교하여 이동 거리를 계산합니다. 
+                    정확도가 낮은 데이터는 필터링하여 불필요한 처리를 줄였습니다.
+                </p>
+            </div>
+
+            <div class="content-section">
+                <h2><span class="section-icon">⚡</span> 도전과 해결</h2>
+                <div class="challenge-item">
+                    <h4>도전 1: GPS 정확도 문제</h4>
+                    <p>
+                        실내에서는 GPS 신호가 약하거나 부정확한 위치 정보를 
+                        받는 경우가 많았습니다.
+                    </p>
+                    <p class="solution">
+                        → 해결: enableHighAccuracy 옵션을 활성화하고, 
+                        정확도가 낮은 데이터는 필터링하여 사용했습니다. 
+                        또한 사용자에게 실외 사용을 권장하는 안내를 추가했습니다.
+                    </p>
+                </div>
+                <div class="challenge-item">
+                    <h4>도전 2: 배터리 소모</h4>
+                    <p>
+                        지속적인 GPS 사용으로 인한 배터리 소모가 큰 문제였습니다.
+                    </p>
+                    <p class="solution">
+                        → 해결: 위치 업데이트 주기를 조정 가능하게 하고, 
+                        사용자가 추적을 일시정지할 수 있는 기능을 추가했습니다.
+                    </p>
+                </div>
+                <div class="challenge-item">
+                    <h4>도전 3: 데이터 누적</h4>
+                    <p>
+                        장시간 사용시 위치 데이터가 누적되어 성능 저하가 발생했습니다.
+                    </p>
+                    <p class="solution">
+                        → 해결: 일정 개수 이상의 데이터는 압축하거나 
+                        서버로 전송하여 로컬 메모리 사용량을 최적화했습니다.
+                    </p>
+                </div>
+            </div>
+
+            <div class="content-section">
+                <h2><span class="section-icon">🎯</span> 프로젝트 성과</h2>
+                <ul class="outcome-list">
+                    <li>
+                        <div>
+                            <strong>API 통합 경험:</strong> 외부 API를 프로젝트에 
+                            성공적으로 통합하고 활용하는 방법 습득
+                        </div>
+                    </li>
+                    <li>
+                        <div>
+                            <strong>실시간 데이터 처리:</strong> 지속적으로 변경되는 
+                            데이터를 효율적으로 처리하는 방법 학습
+                        </div>
+                    </li>
+                    <li>
+                        <div>
+                            <strong>지도 시각화:</strong> 지도 라이브러리를 활용한 
+                            데이터 시각화 기술 습득
+                        </div>
+                    </li>
+                    <li>
+                        <div>
+                            <strong>모바일 최적화:</strong> 모바일 환경에서의 
+                            GPS 활용 및 최적화 경험
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="content-section">
+                <h2><span class="section-icon">💡</span> 배운 점</h2>
+                <p>
+                    이 프로젝트를 통해 <strong>외부 API를 활용하는 방법</strong>과 
+                    <strong>실시간 데이터를 처리하는 기술</strong>을 배웠습니다. 
+                    특히 GPS 정확도, 배터리 소모, 성능 최적화 등 실제 서비스에서 
+                    고려해야 할 다양한 요소들을 경험할 수 있었습니다.
+                </p>
+                <p>
+                    또한 위치 기반 서비스의 활용 가능성을 이해하게 되었으며, 
+                    이를 다양한 분야에 응용할 수 있다는 것을 깨달았습니다. 
+                    사용자 프라이버시와 데이터 보안의 중요성도 인식하게 되었습니다.
+                </p>
+            </div>
+
+            <div style="text-align: center; margin-top: 3rem;">
+                <a href="../index.html#projects" class="btn btn-primary">
+                    다른 프로젝트 보기
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 김민재. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>은행 관리 시스템 - 프로젝트 상세</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .project-detail {
+            min-height: 100vh;
+            padding: 8rem 2rem 4rem;
+        }
+        
+        .back-button {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 600;
+            margin-bottom: 2rem;
+            transition: all 0.3s ease;
+        }
+        
+        .back-button:hover {
+            gap: 1rem;
+        }
+        
+        .project-header {
+            margin-bottom: 3rem;
+        }
+        
+        .project-main-title {
+            font-size: 3rem;
+            font-weight: 800;
+            margin-bottom: 1rem;
+            background: var(--gradient-1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .project-meta {
+            display: flex;
+            gap: 2rem;
+            flex-wrap: wrap;
+            margin-bottom: 2rem;
+        }
+        
+        .meta-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--text-muted);
+        }
+        
+        .meta-label {
+            font-weight: 600;
+            color: var(--primary);
+        }
+        
+        .content-section {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+        }
+        
+        .content-section h2 {
+            font-size: 1.8rem;
+            margin-bottom: 1.5rem;
+            color: var(--text-primary);
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+        
+        .section-icon {
+            font-size: 1.5rem;
+        }
+        
+        .content-section p {
+            color: var(--text-muted);
+            line-height: 1.8;
+            margin-bottom: 1rem;
+        }
+        
+        .feature-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1rem;
+            margin: 1.5rem 0;
+        }
+        
+        .feature-item {
+            background: rgba(99, 102, 241, 0.05);
+            padding: 1rem;
+            border-radius: 8px;
+            border-left: 3px solid var(--primary);
+        }
+        
+        .feature-item h4 {
+            color: var(--text-primary);
+            margin-bottom: 0.5rem;
+            font-size: 1.1rem;
+        }
+        
+        .tech-stack {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            margin-top: 1rem;
+        }
+        
+        .tech-badge {
+            padding: 0.5rem 1rem;
+            background: var(--gradient-1);
+            color: white;
+            border-radius: 20px;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+        
+        .challenge-item {
+            background: rgba(245, 158, 11, 0.05);
+            padding: 1.5rem;
+            border-radius: 8px;
+            border-left: 3px solid var(--warning);
+            margin-bottom: 1rem;
+        }
+        
+        .challenge-item h4 {
+            color: var(--warning);
+            margin-bottom: 0.75rem;
+        }
+        
+        .solution {
+            color: var(--success);
+            font-weight: 600;
+            margin-top: 0.75rem;
+        }
+        
+        .outcome-list {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .outcome-list li {
+            padding: 0.75rem 0;
+            border-bottom: 1px solid var(--border);
+            color: var(--text-secondary);
+            display: flex;
+            align-items: start;
+            gap: 0.75rem;
+        }
+        
+        .outcome-list li:last-child {
+            border-bottom: none;
+        }
+        
+        .outcome-list li::before {
+            content: '✓';
+            color: var(--success);
+            font-weight: bold;
+            flex-shrink: 0;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">MJ.DEV</div>
+            <ul class="nav-menu">
+                <li><a href="../index.html#home" class="nav-link">홈</a></li>
+                <li><a href="../index.html#about" class="nav-link">소개</a></li>
+                <li><a href="../index.html#skills" class="nav-link">기술</a></li>
+                <li><a href="../index.html#projects" class="nav-link">프로젝트</a></li>
+                <li><a href="../index.html#contact" class="nav-link">연락</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="project-detail">
+        <div class="container">
+            <a href="../index.html#projects" class="back-button">
+                ← 프로젝트 목록으로 돌아가기
+            </a>
+
+            <div class="project-header">
+                <h1 class="project-main-title">🏦 은행 관리 시스템</h1>
+                <p style="font-size: 1.2rem; color: var(--text-secondary); margin-bottom: 1.5rem;">
+                    계좌 관리, 입출금, 거래 내역 등 기본적인 은행 시스템 기능 구현
+                </p>
+                <div class="project-meta">
+                    <div class="meta-item">
+                        <span class="meta-label">기간:</span>
+                        <span>2023년</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-label">역할:</span>
+                        <span>Backend Development</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-label">팀 구성:</span>
+                        <span>개인 프로젝트</span>
+                    </div>
+                </div>
+                <div class="tech-stack">
+                    <span class="tech-badge">Java</span>
+                    <span class="tech-badge">MySQL</span>
+                    <span class="tech-badge">JDBC</span>
+                    <span class="tech-badge">SQL</span>
+                    <span class="tech-badge">OOP</span>
+                </div>
+            </div>
+
+            <div class="content-section">
+                <h2><span class="section-icon">📋</span> 프로젝트 개요</h2>
+                <p>
+                    은행 관리 시스템은 <strong>실제 은행의 핵심 기능들을 구현한 콘솔 기반 
+                    애플리케이션</strong>입니다. Java와 MySQL을 사용하여 계좌 생성, 입출금, 
+                    송금, 거래 내역 조회 등의 기능을 구현했습니다.
+                </p>
+                <p>
+                    이 프로젝트는 객체지향 프로그래밍(OOP)의 개념을 실제로 적용하고, 
+                    데이터베이스와의 연동을 경험하며, 금융 시스템의 기본적인 로직을 
+                    이해하는 것을 목표로 개발했습니다.
+                </p>
+            </div>
+
+            <div class="content-section">
+                <h2><span class="section-icon">✨</span> 주요 기능</h2>
+                <div class="feature-list">
+                    <div class="feature-item">
+                        <h4>👤 고객 관리</h4>
+                        <p>고객 등록, 정보 수정, 조회 기능</p>
+                    </div>
+                    <div class="feature-item">
+                        <h4>💳 계좌 관리</h4>
+                        <p>계좌 개설, 해지, 계좌번호 자동 생성</p>
+                    </div>
+                    <div class="feature-item">
+                        <h4>💰 입출금</h4>
+                        <p>입금, 출금, 잔액 조회 기능</p>
+                    </div>
+                    <div class="feature-item">
+                        <h4>🔄 계좌 이체</h4>
+                        <p>다른 계좌로 송금 및 수수료 처리</p>
+                    </div>
+                    <div class="feature-item">
+                        <h4>📊 거래 내역</h4>
+                        <p>모든 거래 기록 조회 및 필터링</p>
+                    </div>
+                    <div class="feature-item">
+                        <h4>🔐 보안 기능</h4>
+                        <p>비밀번호 확인, 권한 관리</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="content-section">
+                <h2><span class="section-icon">🛠️</span> 기술적 구현</h2>
+                
+                <h3 style="color: var(--primary); margin-top: 1.5rem; margin-bottom: 1rem;">📌 객체지향 설계 (OOP)</h3>
+                
+                <p><strong>1. Account 클래스 설계</strong></p>
+                <p>
+                    계좌 정보와 관련된 데이터와 메서드를 캡슐화하여 Account 클래스를 설계했습니다.
+                </p>
+                <div style="background: #1e1e1e; padding: 1.5rem; border-radius: 8px; margin: 1rem 0;">
+                    <pre style="color: #d4d4d4; margin: 0; font-family: 'Consolas', monospace; font-size: 0.9rem; line-height: 1.6;"><code><span style="color: #c792ea;">public class</span> <span style="color: #ffcb6b;">Account</span> {
+    <span style="color: #c792ea;">private</span> String accountNumber;
+    <span style="color: #c792ea;">private</span> String ownerName;
+    <span style="color: #c792ea;">private</span> <span style="color: #c792ea;">double</span> balance;
+    <span style="color: #c792ea;">private</span> String password;
+    
+    <span style="color: #676e95;">// 생성자</span>
+    <span style="color: #c792ea;">public</span> <span style="color: #82aaff;">Account</span>(String ownerName, String password) {
+        <span style="color: #c792ea;">this</span>.accountNumber = <span style="color: #82aaff;">generateAccountNumber</span>();
+        <span style="color: #c792ea;">this</span>.ownerName = ownerName;
+        <span style="color: #c792ea;">this</span>.password = password;
+        <span style="color: #c792ea;">this</span>.balance = <span style="color: #f78c6c;">0.0</span>;
+    }
+    
+    <span style="color: #676e95;">// 입금</span>
+    <span style="color: #c792ea;">public</span> <span style="color: #c792ea;">boolean</span> <span style="color: #82aaff;">deposit</span>(<span style="color: #c792ea;">double</span> amount) {
+        <span style="color: #c792ea;">if</span> (amount <= <span style="color: #f78c6c;">0</span>) {
+            <span style="color: #d4d4d4;">System</span>.out.<span style="color: #82aaff;">println</span>(<span style="color: #c3e88d;">"입금액은 0보다 커야 합니다."</span>);
+            <span style="color: #c792ea;">return false</span>;
+        }
+        <span style="color: #c792ea;">this</span>.balance += amount;
+        <span style="color: #d4d4d4;">System</span>.out.<span style="color: #82aaff;">println</span>(<span style="color: #c3e88d;">"입금 완료: "</span> + amount);
+        <span style="color: #c792ea;">return true</span>;
+    }
+    
+    <span style="color: #676e95;">// 출금</span>
+    <span style="color: #c792ea;">public</span> <span style="color: #c792ea;">boolean</span> <span style="color: #82aaff;">withdraw</span>(<span style="color: #c792ea;">double</span> amount, String pwd) {
+        <span style="color: #c792ea;">if</span> (!<span style="color: #c792ea;">this</span>.password.<span style="color: #82aaff;">equals</span>(pwd)) {
+            <span style="color: #d4d4d4;">System</span>.out.<span style="color: #82aaff;">println</span>(<span style="color: #c3e88d;">"비밀번호가 일치하지 않습니다."</span>);
+            <span style="color: #c792ea;">return false</span>;
+        }
+        <span style="color: #c792ea;">if</span> (amount > <span style="color: #c792ea;">this</span>.balance) {
+            <span style="color: #d4d4d4;">System</span>.out.<span style="color: #82aaff;">println</span>(<span style="color: #c3e88d;">"잔액이 부족합니다."</span>);
+            <span style="color: #c792ea;">return false</span>;
+        }
+        <span style="color: #c792ea;">this</span>.balance -= amount;
+        <span style="color: #d4d4d4;">System</span>.out.<span style="color: #82aaff;">println</span>(<span style="color: #c3e88d;">"출금 완료: "</span> + amount);
+        <span style="color: #c792ea;">return true</span>;
+    }
+    
+    <span style="color: #676e95;">// 잔액 조회</span>
+    <span style="color: #c792ea;">public</span> <span style="color: #c792ea;">double</span> <span style="color: #82aaff;">getBalance</span>() {
+        <span style="color: #c792ea;">return this</span>.balance;
+    }
+}</code></pre>
+                </div>
+
+                <h3 style="color: var(--primary); margin-top: 2rem; margin-bottom: 1rem;">💾 데이터베이스 설계</h3>
+                
+                <p><strong>2. 테이블 구조 설계</strong></p>
+                <div style="background: #1e1e1e; padding: 1.5rem; border-radius: 8px; margin: 1rem 0;">
+                    <pre style="color: #d4d4d4; margin: 0; font-family: 'Consolas', monospace; font-size: 0.9rem; line-height: 1.6;"><code><span style="color: #676e95;">-- 고객 테이블</span>
+<span style="color: #c792ea;">CREATE TABLE</span> customers (
+    customer_id <span style="color: #c792ea;">INT PRIMARY KEY AUTO_INCREMENT</span>,
+    name <span style="color: #c792ea;">VARCHAR</span>(<span style="color: #f78c6c;">100</span>) <span style="color: #c792ea;">NOT NULL</span>,
+    phone <span style="color: #c792ea;">VARCHAR</span>(<span style="color: #f78c6c;">20</span>),
+    email <span style="color: #c792ea;">VARCHAR</span>(<span style="color: #f78c6c;">100</span>),
+    created_at <span style="color: #c792ea;">TIMESTAMP DEFAULT CURRENT_TIMESTAMP</span>
+);
+
+<span style="color: #676e95;">-- 계좌 테이블</span>
+<span style="color: #c792ea;">CREATE TABLE</span> accounts (
+    account_number <span style="color: #c792ea;">VARCHAR</span>(<span style="color: #f78c6c;">20</span>) <span style="color: #c792ea;">PRIMARY KEY</span>,
+    customer_id <span style="color: #c792ea;">INT</span>,
+    balance <span style="color: #c792ea;">DECIMAL</span>(<span style="color: #f78c6c;">15</span>, <span style="color: #f78c6c;">2</span>) <span style="color: #c792ea;">DEFAULT</span> <span style="color: #f78c6c;">0.00</span>,
+    password <span style="color: #c792ea;">VARCHAR</span>(<span style="color: #f78c6c;">255</span>) <span style="color: #c792ea;">NOT NULL</span>,
+    created_at <span style="color: #c792ea;">TIMESTAMP DEFAULT CURRENT_TIMESTAMP</span>,
+    <span style="color: #c792ea;">FOREIGN KEY</span> (customer_id) <span style="color: #c792ea;">REFERENCES</span> customers(customer_id)
+);
+
+<span style="color: #676e95;">-- 거래 내역 테이블</span>
+<span style="color: #c792ea;">CREATE TABLE</span> transactions (
+    transaction_id <span style="color: #c792ea;">INT PRIMARY KEY AUTO_INCREMENT</span>,
+    account_number <span style="color: #c792ea;">VARCHAR</span>(<span style="color: #f78c6c;">20</span>),
+    transaction_type <span style="color: #c792ea;">VARCHAR</span>(<span style="color: #f78c6c;">10</span>), <span style="color: #676e95;">-- 'DEPOSIT', 'WITHDRAW', 'TRANSFER'</span>
+    amount <span style="color: #c792ea;">DECIMAL</span>(<span style="color: #f78c6c;">15</span>, <span style="color: #f78c6c;">2</span>),
+    balance_after <span style="color: #c792ea;">DECIMAL</span>(<span style="color: #f78c6c;">15</span>, <span style="color: #f78c6c;">2</span>),
+    transaction_date <span style="color: #c792ea;">TIMESTAMP DEFAULT CURRENT_TIMESTAMP</span>,
+    <span style="color: #c792ea;">FOREIGN KEY</span> (account_number) <span style="color: #c792ea;">REFERENCES</span> accounts(account_number)
+);</code></pre>
+                </div>
+
+                <p><strong>3. JDBC 연동 및 PreparedStatement 사용</strong></p>
+                <p>
+                    SQL Injection을 방지하기 위해 PreparedStatement를 사용했습니다.
+                </p>
+                <div style="background: #1e1e1e; padding: 1.5rem; border-radius: 8px; margin: 1rem 0;">
+                    <pre style="color: #d4d4d4; margin: 0; font-family: 'Consolas', monospace; font-size: 0.9rem; line-height: 1.6;"><code><span style="color: #676e95;">// 데이터베이스 연결</span>
+<span style="color: #c792ea;">public class</span> <span style="color: #ffcb6b;">DatabaseConnection</span> {
+    <span style="color: #c792ea;">private static final</span> String URL = 
+        <span style="color: #c3e88d;">"jdbc:mysql://localhost:3306/bank_db"</span>;
+    <span style="color: #c792ea;">private static final</span> String USER = <span style="color: #c3e88d;">"root"</span>;
+    <span style="color: #c792ea;">private static final</span> String PASSWORD = <span style="color: #c3e88d;">"password"</span>;
+    
+    <span style="color: #c792ea;">public static</span> Connection <span style="color: #82aaff;">getConnection</span>() 
+            <span style="color: #c792ea;">throws</span> SQLException {
+        <span style="color: #c792ea;">return</span> DriverManager.<span style="color: #82aaff;">getConnection</span>(URL, USER, PASSWORD);
+    }
+}
+
+<span style="color: #676e95;">// 계좌 조회 (PreparedStatement 사용)</span>
+<span style="color: #c792ea;">public</span> Account <span style="color: #82aaff;">getAccount</span>(String accountNumber) {
+    String sql = <span style="color: #c3e88d;">"SELECT * FROM accounts WHERE account_number = ?"</span>;
+    
+    <span style="color: #c792ea;">try</span> (Connection conn = DatabaseConnection.<span style="color: #82aaff;">getConnection</span>();
+         PreparedStatement pstmt = conn.<span style="color: #82aaff;">prepareStatement</span>(sql)) {
+        
+        pstmt.<span style="color: #82aaff;">setString</span>(<span style="color: #f78c6c;">1</span>, accountNumber);
+        ResultSet rs = pstmt.<span style="color: #82aaff;">executeQuery</span>();
+        
+        <span style="color: #c792ea;">if</span> (rs.<span style="color: #82aaff;">next</span>()) {
+            <span style="color: #c792ea;">return new</span> <span style="color: #82aaff;">Account</span>(
+                rs.<span style="color: #82aaff;">getString</span>(<span style="color: #c3e88d;">"account_number"</span>),
+                rs.<span style="color: #82aaff;">getInt</span>(<span style="color: #c3e88d;">"customer_id"</span>),
+                rs.<span style="color: #82aaff;">getDouble</span>(<span style="color: #c3e88d;">"balance"</span>)
+            );
+        }
+    } <span style="color: #c792ea;">catch</span> (SQLException e) {
+        e.<span style="color: #82aaff;">printStackTrace</span>();
+    }
+    <span style="color: #c792ea;">return null</span>;
+}</code></pre>
+                </div>
+
+                <p><strong>4. 트랜잭션 처리 (송금 기능)</strong></p>
+                <p>
+                    송금 시 출금과 입금이 모두 성공해야 하므로 트랜잭션을 사용합니다.
+                </p>
+                <div style="background: #1e1e1e; padding: 1.5rem; border-radius: 8px; margin: 1rem 0;">
+                    <pre style="color: #d4d4d4; margin: 0; font-family: 'Consolas', monospace; font-size: 0.9rem; line-height: 1.6;"><code><span style="color: #c792ea;">public</span> <span style="color: #c792ea;">boolean</span> <span style="color: #82aaff;">transfer</span>(String fromAccount, String toAccount, 
+                          <span style="color: #c792ea;">double</span> amount) {
+    Connection conn = <span style="color: #f78c6c;">null</span>;
+    
+    <span style="color: #c792ea;">try</span> {
+        conn = DatabaseConnection.<span style="color: #82aaff;">getConnection</span>();
+        conn.<span style="color: #82aaff;">setAutoCommit</span>(<span style="color: #f78c6c;">false</span>); <span style="color: #676e95;">// 트랜잭션 시작</span>
+        
+        <span style="color: #676e95;">// 1. 출금 계좌에서 금액 차감</span>
+        String withdrawSql = 
+            <span style="color: #c3e88d;">"UPDATE accounts SET balance = balance - ? "</span> +
+            <span style="color: #c3e88d;">"WHERE account_number = ? AND balance >= ?"</span>;
+        PreparedStatement pstmt1 = conn.<span style="color: #82aaff;">prepareStatement</span>(withdrawSql);
+        pstmt1.<span style="color: #82aaff;">setDouble</span>(<span style="color: #f78c6c;">1</span>, amount);
+        pstmt1.<span style="color: #82aaff;">setString</span>(<span style="color: #f78c6c;">2</span>, fromAccount);
+        pstmt1.<span style="color: #82aaff;">setDouble</span>(<span style="color: #f78c6c;">3</span>, amount);
+        <span style="color: #c792ea;">int</span> rows1 = pstmt1.<span style="color: #82aaff;">executeUpdate</span>();
+        
+        <span style="color: #c792ea;">if</span> (rows1 == <span style="color: #f78c6c;">0</span>) {
+            conn.<span style="color: #82aaff;">rollback</span>(); <span style="color: #676e95;">// 실패시 롤백</span>
+            <span style="color: #c792ea;">return false</span>;
+        }
+        
+        <span style="color: #676e95;">// 2. 입금 계좌에 금액 추가</span>
+        String depositSql = 
+            <span style="color: #c3e88d;">"UPDATE accounts SET balance = balance + ? "</span> +
+            <span style="color: #c3e88d;">"WHERE account_number = ?"</span>;
+        PreparedStatement pstmt2 = conn.<span style="color: #82aaff;">prepareStatement</span>(depositSql);
+        pstmt2.<span style="color: #82aaff;">setDouble</span>(<span style="color: #f78c6c;">1</span>, amount);
+        pstmt2.<span style="color: #82aaff;">setString</span>(<span style="color: #f78c6c;">2</span>, toAccount);
+        <span style="color: #c792ea;">int</span> rows2 = pstmt2.<span style="color: #82aaff;">executeUpdate</span>();
+        
+        <span style="color: #c792ea;">if</span> (rows2 == <span style="color: #f78c6c;">0</span>) {
+            conn.<span style="color: #82aaff;">rollback</span>(); <span style="color: #676e95;">// 실패시 롤백</span>
+            <span style="color: #c792ea;">return false</span>;
+        }
+        
+        conn.<span style="color: #82aaff;">commit</span>(); <span style="color: #676e95;">// 모두 성공시 커밋</span>
+        <span style="color: #d4d4d4;">System</span>.out.<span style="color: #82aaff;">println</span>(<span style="color: #c3e88d;">"송금 완료!"</span>);
+        <span style="color: #c792ea;">return true</span>;
+        
+    } <span style="color: #c792ea;">catch</span> (SQLException e) {
+        <span style="color: #c792ea;">if</span> (conn != <span style="color: #f78c6c;">null</span>) {
+            <span style="color: #c792ea;">try</span> {
+                conn.<span style="color: #82aaff;">rollback</span>(); <span style="color: #676e95;">// 예외 발생시 롤백</span>
+            } <span style="color: #c792ea;">catch</span> (SQLException ex) {
+                ex.<span style="color: #82aaff;">printStackTrace</span>();
+            }
+        }
+        <span style="color: #c792ea;">return false</span>;
+    } <span style="color: #c792ea;">finally</span> {
+        <span style="color: #c792ea;">if</span> (conn != <span style="color: #f78c6c;">null</span>) {
+            <span style="color: #c792ea;">try</span> {
+                conn.<span style="color: #82aaff;">close</span>();
+            } <span style="color: #c792ea;">catch</span> (SQLException e) {
+                e.<span style="color: #82aaff;">printStackTrace</span>();
+            }
+        }
+    }
+}</code></pre>
+                </div>
+
+                <p>
+                    <strong>성능 최적화:</strong> 자주 조회되는 컬럼(account_number, customer_id)에 
+                    인덱스를 추가하고, 불필요한 JOIN을 줄이며, 페이징 처리를 도입하여 
+                    대용량 거래 내역 조회 시 성능을 개선했습니다.
+                </p>
+            </div>
+
+            <div class="content-section">
+                <h2><span class="section-icon">⚡</span> 도전과 해결</h2>
+                <div class="challenge-item">
+                    <h4>도전 1: 동시성 문제</h4>
+                    <p>
+                        여러 사용자가 동시에 같은 계좌에 접근할 경우 
+                        데이터 불일치가 발생할 수 있었습니다.
+                    </p>
+                    <p class="solution">
+                        → 해결: 데이터베이스 트랜잭션과 락(Lock) 메커니즘을 학습하고 적용하여, 
+                        동시성 문제를 해결했습니다. 또한 synchronized 키워드를 
+                        사용하여 Java 레벨에서도 제어했습니다.
+                    </p>
+                </div>
+                <div class="challenge-item">
+                    <h4>도전 2: 데이터 무결성</h4>
+                    <p>
+                        잔액이 부족한데도 출금이 되거나, 송금 중 오류 발생시 
+                        한쪽 계좌에만 금액이 변경되는 문제가 있었습니다.
+                    </p>
+                    <p class="solution">
+                        → 해결: 비즈니스 로직에 유효성 검사를 철저히 추가하고, 
+                        트랜잭션의 원자성(Atomicity)을 보장하여 
+                        '모두 성공' 또는 '모두 실패'가 되도록 구현했습니다.
+                    </p>
+                </div>
+                <div class="challenge-item">
+                    <h4>도전 3: SQL 성능 최적화</h4>
+                    <p>
+                        거래 내역이 많아질수록 조회 속도가 느려지는 문제가 발생했습니다.
+                    </p>
+                    <p class="solution">
+                        → 해결: 자주 조회되는 컬럼에 인덱스를 추가하고, 
+                        불필요한 JOIN을 줄이며, 페이징 처리를 도입하여 
+                        성능을 개선했습니다.
+                    </p>
+                </div>
+            </div>
+
+            <div class="content-section">
+                <h2><span class="section-icon">🎯</span> 프로젝트 성과</h2>
+                <ul class="outcome-list">
+                    <li>
+                        <div>
+                            <strong>OOP 실전 적용:</strong> 객체지향 프로그래밍의 
+                            개념을 실제 프로젝트에 적용하며 이해도 향상
+                        </div>
+                    </li>
+                    <li>
+                        <div>
+                            <strong>DB 설계 경험:</strong> 관계형 데이터베이스 설계 및 
+                            정규화 과정 경험
+                        </div>
+                    </li>
+                    <li>
+                        <div>
+                            <strong>트랜잭션 이해:</strong> 금융 시스템에서 중요한 
+                            트랜잭션 개념을 실제로 구현하며 학습
+                        </div>
+                    </li>
+                    <li>
+                        <div>
+                            <strong>보안 인식:</strong> SQL Injection 등 보안 이슈를 
+                            인지하고 방어하는 방법 습득
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="content-section">
+                <h2><span class="section-icon">💡</span> 배운 점</h2>
+                <p>
+                    이 프로젝트는 제게 <strong>백엔드 개발의 기초</strong>를 다지는 
+                    중요한 경험이었습니다. 단순히 CRUD 기능을 구현하는 것을 넘어서, 
+                    <strong>데이터의 일관성과 무결성을 유지하는 것이 얼마나 중요한지</strong> 
+                    깨달았습니다.
+                </p>
+                <p>
+                    특히 금융 시스템의 특성상 조금의 오류도 용납되지 않는다는 점에서, 
+                    철저한 테스트와 예외 처리의 중요성을 배웠습니다. 
+                    또한 데이터베이스 설계가 시스템 전체의 성능과 확장성에 
+                    큰 영향을 미친다는 것을 실감했습니다.
+                </p>
+                <p>
+                    이러한 경험은 이후 다른 프로젝트에서도 데이터베이스를 설계하고 
+                    백엔드 로직을 구현하는 데 큰 도움이 되고 있습니다.
+                </p>
+            </div>
+
+            <div style="text-align: center; margin-top: 3rem;">
+                <a href="../index.html#projects" class="btn btn-primary">
+                    다른 프로젝트 보기
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 김민재. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
